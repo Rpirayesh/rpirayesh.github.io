@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060d16">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Reza Pirayeshshirazinezhad, PhD | Robotics &amp; Autonomous Systems</title>
+<meta name="description" content="Research by Reza Pirayeshshirazinezhad, Assistant Professor of Engineering at Central Connecticut State University. Explore spacecraft formation flying, multi-drone simulation and underwater robotics.">
+<meta property="og:title" content="Reza Pirayeshshirazinezhad, PhD | Robotics &amp; Autonomous Systems">
+<meta property="og:description" content="Explore my research in guidance, navigation and control. Replay 32 simulated drone trajectories in 3D, watch demonstrations and read the papers.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://rpirayesh.github.io/">
+<meta property="og:url" content="https://rpirayesh.github.io/">
+<meta property="og:image" content="https://rpirayesh.github.io/assets/formation.webp">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="preload" as="font" href="fonts/manrope-700.woff" type="font/woff" crossorigin>
+<link rel="preload" as="image" href="assets/space.webp">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","url":"https://rpirayesh.github.io/","name":"Reza Pirayeshshirazinezhad","honorificSuffix":"PhD","jobTitle":"Assistant Professor of Engineering","worksFor":{"@type":"CollegeOrUniversity","name":"Central Connecticut State University","url":"https://www.ccsu.edu/"},"email":"mailto:rp1@ccsu.edu","sameAs":["https://github.com/Rpirayesh","https://scholar.google.com/citations?user=dd7sT-gAAAAJ&hl=en","https://www.youtube.com/channel/UCJvmmXhP1VlOFuNgUAwyf2g/videos"],"knowsAbout":["Spacecraft formation flying","Multi-agent robotics","Guidance, navigation, and control","Artificial intelligence","Autonomous underwater vehicles"]}</script>
+</head>
+<body id="home">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol viewBox="0 0 24 24" id="i-play"><path d="M6.5 4.1a1 1 0 0 1 1.48-.87l13 7.91a1 1 0 0 1 0 1.72l-13 7.91a1 1 0 0 1-1.48-.87z" fill="currentColor" stroke="none"/></symbol><symbol viewBox="0 0 24 24" id="i-pause"><path d="M5 3h5v18H5zm9 0h5v18h-5z" fill="currentColor" stroke="none"/></symbol><symbol viewBox="0 0 24 24" id="i-mail"><rect x="2.2" y="4.4" width="19.6" height="15.2" rx="3"/><path d="m3.2 6 7.4 5.5a2.3 2.3 0 0 0 2.8 0L20.8 6"/></symbol><symbol viewBox="0 0 24 24" id="i-plus"><path d="M12 5v14M5 12h14"/></symbol><symbol viewBox="0 0 24 24" id="i-minus"><path d="M5 12h14"/></symbol><symbol viewBox="0 0 24 24" id="i-close"><path d="m5 5 14 14M5 19 19 5"/></symbol><symbol viewBox="0 0 24 24" id="i-menu"><path d="M2 6h20M2 12h20M2 18h20"/></symbol><symbol viewBox="0 0 24 24" id="i-grid"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol><symbol viewBox="0 0 24 24" id="i-github"><path stroke="none" fill="currentColor" d="M12 .7A11.6 11.6 0 0 0 8.3 23.3c.58.1.79-.25.79-.55v-2.11c-3.25.71-3.93-1.37-3.93-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.27.74-1.56-2.59-.3-5.31-1.29-5.31-5.75 0-1.27.45-2.31 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.21 1.19.93-.26 1.92-.39 2.92-.39 1 0 1.99.13 2.92.39 2.23-1.5 3.2-1.19 3.2-1.19.64 1.6.24 2.79.12 3.08.75.81 1.2 1.85 1.2 3.12 0 4.47-2.73 5.45-5.33 5.74.42.36.79 1.08.79 2.17v3.13c0 .3.2.66.8.54A11.6 11.6 0 0 0 12 .7Z"/></symbol><symbol viewBox="0 0 24 24" id="i-youtube"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M2 5.2C3.2 4 7 4 12 4s8.8 0 10 1.2C23.3 6.5 23.4 9 23.4 12s-.1 5.5-1.4 6.8C20.8 20 17 20 12 20s-8.8 0-10-1.2C.7 17.5.6 15 .6 12S.7 6.5 2 5.2Zm7.7 3.2v7.2l6.4-3.6Z"/></symbol><symbol viewBox="0 0 24 24" id="i-scholar"><path d="m1 9 11-6 11 6-11 6zM5 12v5q7 5 14 0v-5M22 10v7"/></symbol><symbol viewBox="0 0 24 24" id="i-cube"><path d="M12 2 2.8 7v10l9.2 5 9.2-5V7zM3 7l9 5 9-5M12 12v10"/></symbol><symbol viewBox="0 0 24 24" id="i-file"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8.5 12h7m-7 4h5"/></symbol><symbol viewBox="0 0 24 24" id="i-expand"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol><symbol viewBox="0 0 24 24" id="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"/></symbol><symbol viewBox="0 0 24 24" id="i-check"><path d="m4 12 5 5L20 6"/></symbol><symbol viewBox="0 0 24 24" id="i-rotate"><path d="M2 4v6h6"/><path d="M2.6 10a9.4 9.4 0 1 1 1 7"/></symbol><symbol viewBox="0 0 24 24" id="i-chevron"><path d="m6 9 6 6 6-6"/></symbol><symbol viewBox="0 0 24 24" id="i-layers"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol><symbol viewBox="0 0 24 24" id="i-compass"><circle cx="12" cy="12" r="9.5"/><path d="m16 8-2.45 5.55L8 16l2.45-5.55z"/></symbol><symbol viewBox="0 0 24 24" id="i-info"><circle cx="12" cy="12" r="9.5"/><path d="M12 16v-5m0-4v.5"/></symbol><symbol viewBox="0 0 24 24" id="i-orbit"><ellipse cx="12" cy="12" rx="11" ry="5" transform="rotate(-35 12 12)"/><circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/></symbol><symbol viewBox="0 0 24 24" id="i-camera"><path d="M3 6h4l1.5-2h7L17 6h4a1 1 0 0 1 1 1v12H2V7a1 1 0 0 1 1-1Z"/><circle cx="12" cy="12.5" r="4"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header id="header">
+<div class="wrap topbar">
+  <a class="identity" href="#home"><img src="logo.svg" alt="" width="49" height="46"><span>Reza Pirayeshshirazinezhad<span class="degree">, PhD</span></span></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#research">Research</a>
+    <a href="#simulation">3D replay</a>
+    <a href="#videos">Videos</a>
+    <a href="#publications">Publications</a>
+    <a href="#about">About</a>
+    <a href="#contact" class="contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Contact</a>
+  </nav>
+  <button id="menu" class="compact" aria-controls="nav" aria-expanded="false" aria-label="Open navigation"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+</div>
+</header>
+<main id="main">
+<section class="hero" data-slide="0" aria-labelledby="hero-title">
+  <div class="sky" aria-hidden="true">
+    <img class="scene space current" src="assets/space.webp" alt="" fetchpriority="high">
+    <img class="scene air" src="assets/air.webp" alt="" fetchpriority="low">
+    <img class="scene sea" src="assets/sea.webp" alt="" fetchpriority="low">
+  </div>
+  <div class="wrap stage">
+    <div class="intro">
+      <p class="eyebrow">Central Connecticut State University</p>
+      <h1 id="hero-title">Robotics <span>&amp;</span><br> Autonomous Systems</h1>
+      <p class="lead">I’m an assistant professor of engineering studying how spacecraft, drones, and underwater robots navigate and move together.</p>
+      <div class="actions">
+        <a href="#research" class="button primary">Explore research</a>
+        <a href="#videos" class="button outline"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Watch videos</a>
+      </div>
+    </div>
+    <div class="hero-nav">
+      <button class="scene-title" id="hero-project" data-project="space" aria-live="polite" title="Read about this research">Spacecraft formation flying</button>
+      <div class="switches" role="group" aria-label="Choose a concept illustration">
+       <button aria-label="Spacecraft formation flying" aria-pressed="true" data-slide="0"></button>
+       <button aria-label="Multi-drone coordination" aria-pressed="false" data-slide="1"></button>
+       <button aria-label="Underwater robotics" aria-pressed="false" data-slide="2"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="research" aria-labelledby="research-title">
+  <div class="section-title">
+    <h2 id="research-title">Featured research</h2>
+    <button class="text-action" id="all-projects" aria-expanded="false" aria-controls="extra"><span>All projects</span><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></button>
+  </div>
+  <div class="projects">
+    <button class="project" data-project="air" aria-label="Read about multi-drone coordination"><span class="cover air"><img src="assets/air.webp" alt=""></span><span class="projectbody"><span class="projecthead"><strong>Multi-drone coordination</strong><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></span><span class="summary">How do 32 drones move through the same maze? Explore their paths from any angle.</span></span></button>
+    <button class="project" data-project="space" aria-label="Read about spacecraft formation flying"><span class="cover space"><img src="assets/formation.webp" alt=""></span><span class="projectbody"><span class="projecthead"><strong>Spacecraft formation flying</strong><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></span><span class="summary">Two spacecraft, a kilometer apart, must stay aligned to form one X-ray telescope.</span></span></button>
+    <button class="project" data-project="sea" aria-label="Read about underwater robotics"><span class="cover sea"><img src="assets/sea.webp" alt=""></span><span class="projectbody"><span class="projecthead"><strong>Underwater robotics</strong><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></span><span class="summary">A robotic follower needs to hold its position relative to a leader as ocean currents change.</span></span></button>
+  </div>
+  <div id="extra" hidden>
+   <button class="projectline" data-project="bicycle"><strong>Bicycle stabilization</strong><span>Dynamics and control</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+   <button class="projectline" data-project="evtol"><strong>E8-200 electric aircraft</strong><span>Aircraft design</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+   <button class="projectline" data-project="learning"><strong>Learning to control a drone</strong><span>Reinforcement learning</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+   <button class="projectline" data-project="cloud"><strong>3D generation in the cloud</strong><span>Generative AI</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+  </div>
+</section>
+
+<section class="band" id="simulation" aria-labelledby="sim-title">
+  <div class="wrap lab section">
+    <div class="simtext">
+      <div class="eyebrow">Interactive simulation</div>
+      <h2 id="sim-title">32 drones in 3D</h2>
+      <p>Each trail follows one drone through a maze. Rotate the view to see how paths that cross from above can pass at different heights.</p>
+      <p>Choose a drone to isolate its path, or move the timeline to inspect any of the 440 recorded steps.</p>
+      <div class="source-links">
+       <button data-video="drone" class="text-action"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg> Watch in Gazebo</button>
+       <a class="text-action" href="https://github.com/Rpirayesh/ros2_gz_multi_drone_replay_sim" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Code &amp; data</a>
+      </div>
+      <details class="datanote"><summary><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg> About the data</summary>
+        <p>This replay uses simulated positions and yaw from my ROS 2 repository. The walls follow the Gazebo world file. The grid marks z = 0. Some paths extend below it or beyond the maze, as recorded. Drone symbols are enlarged for visibility. Playback speed is for inspection.</p>
+      </details>
+    </div>
+    <div class="simbox" id="simbox">
+     <div class="simbar">
+      <label class="selectbox"><span class="sr">Focus on a drone</span><select id="focus"><option value="-1">All drones</option><option value="0">Drone 0</option><option value="1">Drone 1</option><option value="2">Drone 2</option><option value="3">Drone 3</option><option value="4">Drone 4</option><option value="5">Drone 5</option><option value="6">Drone 6</option><option value="7">Drone 7</option><option value="8">Drone 8</option><option value="9">Drone 9</option><option value="10">Drone 10</option><option value="11">Drone 11</option><option value="12">Drone 12</option><option value="13">Drone 13</option><option value="14">Drone 14</option><option value="15">Drone 15</option><option value="16">Drone 16</option><option value="17">Drone 17</option><option value="18">Drone 18</option><option value="19">Drone 19</option><option value="20">Drone 20</option><option value="21">Drone 21</option><option value="22">Drone 22</option><option value="23">Drone 23</option><option value="24">Drone 24</option><option value="25">Drone 25</option><option value="26">Drone 26</option><option value="27">Drone 27</option><option value="28">Drone 28</option><option value="29">Drone 29</option><option value="30">Drone 30</option><option value="31">Drone 31</option></select><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></label>
+      <div class="views" role="group" aria-label="Camera view">
+       <button data-view="iso" aria-pressed="true">3D</button>
+       <button data-view="top" aria-pressed="false">Top</button>
+       <button data-view="side" aria-pressed="false">Side</button>
+      </div>
+      <button class="compact" id="full" title="Expand replay" aria-label="Expand replay"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
+     </div>
+     <div class="viewport">
+       <canvas id="world" role="img" aria-label="3D replay of 32 simulated drones. Drag to rotate or use the arrow keys. Select a drone to show its coordinates." tabindex="0"></canvas>
+       <span id="loading">Loading trajectories…</span>
+       <div class="zoom">
+        <button class="compact" id="zin" aria-label="Zoom in" title="Zoom in"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+        <button class="compact" id="zout" aria-label="Zoom out" title="Zoom out"><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></button>
+        <button class="compact" id="restore" aria-label="Reset view" title="Reset view"><svg class="icon" aria-hidden="true"><use href="#i-rotate"/></svg></button>
+       </div>
+       <div id="coords">Drag to rotate</div>
+     </div>
+     <div class="transport">
+       <button id="run" class="compact" aria-label="Play replay" title="Play replay"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+       <input aria-label="Simulation step" type="range" id="timeline" min="0" max="439" step="1" value="288">
+       <output for="timeline" id="step">288 / 439</output>
+       <button id="speed" aria-label="Playback speed, 1 times" title="Change playback speed">1×</button>
+     </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="videos" aria-labelledby="videos-title">
+ <div class="section-title">
+  <h2 id="videos-title">Research videos</h2>
+  <a class="text-action" href="https://www.youtube.com/channel/UCJvmmXhP1VlOFuNgUAwyf2g/videos" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg> YouTube channel</a>
+ </div>
+ <div class="cinema">
+  <div class="screen">
+   <div id="player"></div>
+   <div class="now"><h3 id="now-title"></h3><div id="where"></div></div>
+  </div>
+  <div class="library">
+    <div class="filters" role="group" aria-label="Filter by video source">
+     <button data-source="all" aria-pressed="true">All <span>7</span></button>
+     <button data-source="YouTube" aria-pressed="false">YouTube <span>4</span></button>
+     <button data-source="GitHub" aria-pressed="false">GitHub <span>3</span></button>
+    </div>
+    <div class="playlist" id="playlist" aria-label="Select a video"></div>
+  </div>
+ </div>
+ <figure class="flight">
+   <button id="inspect" aria-label="Enlarge the indoor drone flight photograph"><img src="assets/indoor.png" loading="lazy" alt="Two small quadcopters in flight inside a netted testing area." width="1312" height="320"><span class="markers" aria-hidden="true"></span><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button>
+   <figcaption><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg> <span>Indoor flight test <span class="sep">·</span> Two quadcopters in a netted flight space</span></figcaption>
+ </figure>
+</section>
+
+<section class="band" id="publications" aria-labelledby="papers-heading">
+ <div class="wrap section">
+  <div class="section-title">
+    <h2 id="papers-heading">Selected publications</h2>
+    <a class="text-action" href="https://scholar.google.com/citations?user=dd7sT-gAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg> Google Scholar</a>
+  </div>
+  <div class="publications">
+   <details class="paper"><summary><span class="year">2025</span><span class="paperhead"><strong>Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Systems</strong><span>arXiv preprint · with Nima Fathi</span></span><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="abstract"><p>We test the same control framework on two different problems. Spacecraft must stay aligned, while an underwater robot must follow a leader despite changing currents. The model estimates both the energy cost and the tracking error of each control choice.</p><a class="text-action" href="https://arxiv.org/abs/2509.15491" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Read preprint</a></div></details>
+   <details class="paper"><summary><span class="year">2025</span><span class="paperhead"><strong>Explainable AI-Enhanced Supervisory Control for High-Precision Spacecraft Formation</strong><span>arXiv preprint</span></span><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="abstract"><p>For the Virtual Telescope for X-ray Observation (VTXO), a controller must preserve the alignment of a lens and a detector on separate satellites. I use Monte Carlo simulations and neural networks to predict how mission settings affect energy use and pointing accuracy.</p><a class="text-action" href="https://arxiv.org/abs/2509.13331" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Read preprint</a></div></details>
+   <details class="paper"><summary><span class="year">2024</span><span class="paperhead"><strong>Bicycle Stabilization using mechanism optimization and Digital LQR</strong><span>arXiv preprint</span></span><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="abstract"><p>A stationary bicycle cannot rely on forward motion to stay upright. I model a lateral pendulum that moves the center of mass, check the equations against ADAMS simulations, and compare how different balancing mechanisms recover from a lean.</p><a class="text-action" href="https://arxiv.org/abs/2401.06441" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Read preprint</a></div></details>
+   <details class="paper"><summary><span class="year">2022</span><span class="paperhead"><strong>Designing Monte Carlo Simulation and an Optimal Machine Learning to Optimize and Model Space Missions</strong><span>IEEE Access · Journal article</span></span><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="abstract"><p>Testing every controller setting during a space mission is impractical. We ran simulations across many possible conditions and trained models to predict useful controller settings for the two-spacecraft telescope.</p><a class="text-action" href="https://doi.org/10.1109/ACCESS.2022.3170438" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Read paper</a></div></details>
+   <details class="paper"><summary><span class="year">2022</span><span class="paperhead"><strong>Artificial intelligence, controls, and sensor fusion for optimization and modeling of space missions and particle accelerators</strong><span>University of New Mexico · PhD dissertation</span></span><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="abstract"><p>My dissertation connects precision formation flight with radio-frequency control in particle accelerators. Both require accurate decisions with limited computing resources.</p><a class="text-action" href="https://digitalrepository.unm.edu/me_etds/196/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Read dissertation</a></div></details>
+   <details class="paper"><summary><span class="year">2018</span><span class="paperhead"><strong>Attitude Control of a Two-CubeSat Virtual Telescope in Highly Elliptical Orbits</strong><span>AIAA Guidance, Navigation, and Control Conference</span></span><span class="round"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="abstract"><p>Two CubeSats must point accurately enough to work as a single telescope. This paper studies how to control their orientation as they travel through a highly elliptical orbit.</p><a class="text-action" href="https://doi.org/10.2514/6.2018-0866" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Read paper</a></div></details>
+  </div>
+ </div>
+</section>
+<section id="about" class="wrap section about" aria-labelledby="about-heading">
+  <img class="portrait" width="640" height="640" loading="lazy" src="assets/reza.jpg" alt="Reza Pirayeshshirazinezhad">
+  <div class="bio">
+    <div class="eyebrow">About me</div>
+    <h2 id="about-heading">Reza Pirayeshshirazinezhad, PhD</h2>
+    <p>I’m an assistant professor in the Department of Engineering at Central Connecticut State University. I study how machines use sensor data and feedback to move precisely, even when their surroundings change.</p>
+    <p>I earned my PhD in mechanical engineering at the University of New Mexico and conducted postdoctoral research at Texas A&amp;M University. My work connects control theory with machine learning, from balancing a stationary bicycle to aligning two spacecraft.</p>
+    <p>At Central, I teach dynamics, statics, advanced mechanics of materials, and introductory engineering. I also advise senior design teams.</p>
+    <div class="source-links">
+     <a class="text-action" href="https://github.com/Rpirayesh" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+     <a class="text-action" href="https://scholar.google.com/citations?user=dd7sT-gAAAAJ&amp;hl=en" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg> Google Scholar</a>
+     <a class="text-action" href="https://www.youtube.com/channel/UCJvmmXhP1VlOFuNgUAwyf2g/videos" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg> YouTube</a>
+    </div>
+  </div>
+</section>
+<section class="band" id="contact" aria-labelledby="contact-heading">
+ <div class="wrap reach">
+  <div><h2 id="contact-heading">Get in touch</h2><p>For research collaborations, student projects, or questions about my work.</p></div>
+  <div class="address"><a class="button primary" href="mailto:rp1@ccsu.edu"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> rp1@ccsu.edu</a><button id="copy" class="compact" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button><span role="status" id="copied"></span></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap bottom"><span>© 2026 Reza Pirayeshshirazinezhad</span><button id="credits">Image &amp; data credits</button><a href="#home">Back to top</a></div></footer>
+<dialog id="detail" aria-labelledby="detail-name"><button class="close compact" aria-label="Close dialog" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button><div id="detail-content"></div></dialog>
+<noscript>Interactive demos require JavaScript. Visit <a href="https://www.youtube.com/channel/UCJvmmXhP1VlOFuNgUAwyf2g/videos">YouTube</a> or <a href="https://github.com/Rpirayesh">GitHub</a> for the videos and code.</noscript>
+<script src="main.js" defer></script>
+<script type="module" src="replay.js"></script>
+</body>
+</html>
